@@ -213,10 +213,11 @@ variants.forEach(variant => {
     // inputOption.activeBorder no aplica en HC
     delete theme.colors['inputOption.activeBorder'];
     // Secondary buttons: HC hereda los valores base (#313244 / fgWhite / #3f3c4f) — coinciden con la propuesta probada
-    // Indent guides HC: guía base con guideMid; la activa va en el blanco del
-    // cuerpo (fgBase) en lugar del accent, que competía con los bordes del sidebar
-    theme.colors['editorIndentGuide.background1'] = palette.guideMid;
-    theme.colors['editorIndentGuide.activeBackground1'] = palette.fgBase;
+    // Indent guides HC: base en guideMid translúcido y activa en un gris lila más
+    // suave que el blanco, que sobre el código resultaba intenso; el árbol mantiene
+    // fgBase para leerse sobre el sidebar, y el accent queda solo en los bordes
+    theme.colors['editorIndentGuide.background1'] = '#625e749d';
+    theme.colors['editorIndentGuide.activeBackground1'] = '#8b86a7';
     theme.colors['tree.tableColumnsBorder'] = palette.uiAccentStrong;
     theme.colors['peekView.border'] = palette.uiAccentStrong;
     theme.colors['list.activeSelectionBackground'] = '#8c8eff33';
