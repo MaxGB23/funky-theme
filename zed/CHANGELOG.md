@@ -4,6 +4,10 @@ Independent history of the Zed extension (`zed/extension.toml`). Never merged
 into the root VS Code changelog (plan §D5: each channel versions alone).
 
 ## [Unreleased]
+- Changed the active indent guide in Darker to a stronger alpha (`#544f64e1`,
+  up from `#544f64d1`) in the editor and the panel. The ultra-nocturnal
+  background swallows the previous weight, so the active guide needed one step
+  more opacity to stay findable; Dark and Italic keep `#625e74d1`.
 - Changed built-in types (`string`, `number`, `int`) from purple to the same
   yellow as every other type — in VS Code a primitive in type position matches
   `support.type` (yellow), and Zed has no separate `storage.type`/

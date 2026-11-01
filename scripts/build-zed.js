@@ -91,6 +91,12 @@ function buildStyle(profile) {
   if (profile === 'ultra-nocturno') {
     applyHexTransform(style, zedDarkerBackgrounds);
     applyHexTransform(style, darkerColorAdjustments);
+    // Guías: en Darker la activa sube un paso de alpha (d1 -> e1) porque el fondo
+    // ultra-nocturno la apaga; el transform de prefijo conserva el alpha, así que
+    // el valor se fija después. Editor y panel comparten el token y van juntos.
+    style['editor.indent_guide_active'] = '#544f64e1';
+    style['panel.indent_guide_active'] = '#544f64e1';
+    style['panel.indent_guide_hover'] = '#544f64e1';
   }
   return style;
 }
