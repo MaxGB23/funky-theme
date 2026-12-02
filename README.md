@@ -1,6 +1,6 @@
 <h1 align="center">Funky Theme 👻</h1>
 
-<p align="center">A vibrant, semantically-driven dark theme for VS Code, Cursor, and Antigravity — built for reading and reviewing code as much as writing it.</p>
+<p align="center">Most dark themes are designed to disappear. Funky Theme is designed to be looked at — vibrant semantics for the code you read in VS Code, Cursor, Antigravity and Zed.</p>
 
 <p align="center">
   <img src="public/images/funky-theme-badges.svg" alt="Funky Theme — release, downloads, variants and license">
