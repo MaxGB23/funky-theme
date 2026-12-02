@@ -12,6 +12,13 @@
 
 ---
 
+<details>
+<summary><strong>Index</strong> — jump to a section</summary>
+
+<p><a href="#-screenshots">Screenshots</a> · <a href="#-variants--five-ways-to-read-the-same-code">Variants</a> · <a href="#-color-philosophy">Colors</a> · <a href="#installation">Installation</a> · <a href="#-zed-support">Zed</a> · <a href="#terminal-based-ai-agents-beta">AI Agents</a> · <a href="#-maintenance--contributing">Contributing</a></p>
+
+</details>
+
 ## 📸 Screenshots
 
 <p align="center"><strong>Funky Dark</strong></p>
