@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="531" height="28" role="img" aria-label="Funky Theme: version 3.3.0, 10.2K downloads, 5 variants, MIT license">
-  <title>Funky Theme: version 3.3.0, 10.2K downloads, 5 variants, MIT license</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="638" height="28" role="img" aria-label="Funky Theme: version 3.3.0, 10.2K downloads, 5 variants, 98 syntax scopes, MIT license">
+  <title>Funky Theme: version 3.3.0, 10.2K downloads, 5 variants, 98 syntax scopes, MIT license</title>
   <defs>
-    <clipPath id="rounded"><rect width="531" height="28" rx="4"/></clipPath>
+    <clipPath id="rounded"><rect width="638" height="28" rx="4"/></clipPath>
   </defs>
   <g clip-path="url(#rounded)" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-weight="700" font-size="11">
     <rect x="0" y="0" width="77" height="28" fill="#2e2a3a"/>
@@ -16,9 +16,13 @@
     <text x="336" y="18" fill="#f8f8f2" text-anchor="middle" letter-spacing="0.9">VARIANTS</text>
     <rect x="378" y="0" width="31" height="28" fill="#96e7ff"/>
     <text x="393.5" y="18" fill="#211e2b" text-anchor="middle" letter-spacing="0.4">5</text>
-    <rect x="409" y="0" width="77" height="28" fill="#2e2a3a"/>
-    <text x="447.5" y="18" fill="#f8f8f2" text-anchor="middle" letter-spacing="0.9">LICENSE</text>
-    <rect x="486" y="0" width="45" height="28" fill="#b9ffba"/>
-    <text x="508.5" y="18" fill="#211e2b" text-anchor="middle" letter-spacing="0.4">MIT</text>
+    <rect x="409" y="0" width="69" height="28" fill="#2e2a3a"/>
+    <text x="443.5" y="18" fill="#f8f8f2" text-anchor="middle" letter-spacing="0.9">SCOPES</text>
+    <rect x="478" y="0" width="38" height="28" fill="#fff9b7"/>
+    <text x="497" y="18" fill="#211e2b" text-anchor="middle" letter-spacing="0.4">98</text>
+    <rect x="516" y="0" width="77" height="28" fill="#2e2a3a"/>
+    <text x="554.5" y="18" fill="#f8f8f2" text-anchor="middle" letter-spacing="0.9">LICENSE</text>
+    <rect x="593" y="0" width="45" height="28" fill="#b9ffba"/>
+    <text x="615.5" y="18" fill="#211e2b" text-anchor="middle" letter-spacing="0.4">MIT</text>
   </g>
 </svg>
