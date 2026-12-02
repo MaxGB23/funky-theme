@@ -1,14 +1,14 @@
-# Funky Theme 👻
+<h1 align="center">Funky Theme 👻</h1>
 
-> A vibrant, semantically-driven dark theme for Visual Studio Code, Cursor, and Antigravity — breaking away from the usual dull dark themes.
+<p align="center">A vibrant, semantically-driven dark theme for Visual Studio Code, Cursor, and Antigravity — breaking away from the usual dull dark themes.</p>
 
-As terminal agents and AI handle more of the heavy lifting, the IDE is becoming less of a place to write everything and more of a place to review, understand, and refine. Funky Theme embraces that shift with bright, vibrant semantics — because if you're going to look at code, it shouldn't have to look dull.
+<p align="center">
+  <img src="public/images/funky-theme-badges.svg" alt="Funky Theme — v3.3.0, 10.2K downloads, 5 variants, MIT license" width="531">
+</p>
 
-<img src="public/images/funky-theme-badges.svg" alt="Funky Theme — v3.3.0, 10.2K downloads, 5 variants, MIT license" width="531">
+<p align="center"><strong>📦 Get it on the <a href="https://marketplace.visualstudio.com/items?itemName=MaxGB23.funky-theme-vscode">VS Code Marketplace</a> · <a href="https://open-vsx.org/extension/MaxGB23/funky-theme-vscode">Open VSX</a> · <a href="https://zed.dev/extensions/funky-theme">Zed Extensions</a></strong></p>
 
-**📦 Get it on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=MaxGB23.funky-theme-vscode) · [Open VSX](https://open-vsx.org/extension/MaxGB23/funky-theme-vscode) · [Zed Extensions](https://zed.dev/extensions/funky-theme)**
-
-> 🧪 **AI Coding Agents (Beta):** [funky-theme-tui](https://github.com/MaxGB23/funky-theme-tui) · Claude Code · OpenCode · Pi
+<p align="center">🧪 <strong>AI Coding Agents (Beta):</strong> <a href="https://github.com/MaxGB23/funky-theme-tui">funky-theme-tui</a> · Claude Code · OpenCode · Pi</p>
 
 ---
 
@@ -33,6 +33,8 @@ As terminal agents and AI handle more of the heavy lifting, the IDE is becoming 
 </p>
 
 ---
+
+As terminal agents and AI handle more of the heavy lifting, the IDE is becoming less of a place to write everything and more of a place to review, understand, and refine. Funky Theme embraces that shift with bright, vibrant semantics — because if you're going to look at code, it shouldn't have to look dull.
 
 ## 🎨 Variants — Five ways to read the same code
 
