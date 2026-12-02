@@ -18,6 +18,9 @@
 //   Open VSX -> GET  https://open-vsx.org/api/MaxGB23/funky-theme-vscode  (downloadCount)
 //   Zed      -> no expone API pública; se copia del badge del portfolio
 // La tira es un artefacto: si no se regenera, queda mostrando números viejos.
+// Los MISMOS números viven a mano en la tabla de Installation del README (columna
+// Downloads). El script imprime los tres valores de esa columna para copiarlos tal cual:
+// si cambia uno y no el otro, la tira y la tabla se contradicen.
 
 const fs = require('fs');
 const path = require('path');
@@ -117,3 +120,4 @@ fs.writeFileSync(outFile, svg);
 
 console.log(`badges -> public/images/funky-theme-badges.svg (${totalWidth}x${HEIGHT})`);
 console.log(`  release v${version} · downloads ${compact(totalDownloads)} (${totalDownloads}) · variants ${VARIANTS}`);
+console.log(`  installation table: VS Code ${registries.vscode} · Open VSX ${compact(registries.openvsx)} · Zed ${compact(registries.zed)}`);
