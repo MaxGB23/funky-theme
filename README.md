@@ -141,12 +141,12 @@ Settings the maintainer enjoys — not required, but they make the editor feel b
 
 ## 📦 Installation
 
-| Platform | Status |
+| Platform | Downloads |
 |---|---|
-| [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=MaxGB23.funky-theme-vscode) | Published |
-| [Open VSX](https://open-vsx.org/extension/MaxGB23/funky-theme-vscode) (Cursor, Antigravity, VSCodium…) | Published |
-| [Zed Extensions](https://zed.dev/extensions/funky-theme) | Published |
-| [AI Coding Agents](https://github.com/MaxGB23/funky-theme-tui) | Beta — install from repo |
+| [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=MaxGB23.funky-theme-vscode) | 327 |
+| [Open VSX](https://open-vsx.org/extension/MaxGB23/funky-theme-vscode) (Cursor, Antigravity, VSCodium…) | 5.4K |
+| [Zed Extensions](https://zed.dev/extensions/funky-theme) | 4.5K |
+| [AI Coding Agents](https://github.com/MaxGB23/funky-theme-tui) | Beta — from repo |
 
 Funky Theme is available on both major VS Code-compatible registries — the **VS Code Marketplace** and **Open VSX** — plus the GitHub Releases `.vsix` for anything else. Pick the path that fits your editor.
 
