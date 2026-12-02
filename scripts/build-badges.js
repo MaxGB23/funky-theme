@@ -53,7 +53,11 @@ function compact(n) {
 
 // label -> fondo oscuro del tema · value -> color de paleta
 const badges = [
-  { label: 'RELEASE', value: `v${version}`, color: palette.purpleDim },
+  // purpleBright, no purpleDim: el dim (#c792ea) da 6.8:1 contra el texto oscuro y
+  // el bright (#eaa9fc) 9.0:1, que cae en la misma banda que los otros tres badges.
+  { label: 'RELEASE', value: `v${version}`, color: palette.purpleBright },
+  // pinkAccent, no pinkLight: con RELEASE en purpleBright (#eaa9fc) las dos celdas
+  // claras quedaban una al lado de la otra y se leían como el mismo rosa.
   { label: 'DOWNLOADS', value: compact(totalDownloads), color: palette.pinkAccent },
   { label: 'VARIANTS', value: String(VARIANTS), color: palette.cyanAccent },
   { label: 'LICENSE', value: 'MIT', color: palette.greenAccent }

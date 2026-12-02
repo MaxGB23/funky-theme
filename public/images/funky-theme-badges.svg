@@ -6,7 +6,7 @@
   <g clip-path="url(#rounded)" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-weight="700" font-size="11">
     <rect x="0" y="0" width="77" height="28" fill="#2e2a3a"/>
     <text x="38.5" y="18" fill="#f8f8f2" text-anchor="middle" letter-spacing="0.9">RELEASE</text>
-    <rect x="77" y="0" width="66" height="28" fill="#c792ea"/>
+    <rect x="77" y="0" width="66" height="28" fill="#eaa9fc"/>
     <text x="110" y="18" fill="#211e2b" text-anchor="middle" letter-spacing="0.4">v3.3.0</text>
     <rect x="143" y="0" width="92" height="28" fill="#2e2a3a"/>
     <text x="189" y="18" fill="#f8f8f2" text-anchor="middle" letter-spacing="0.9">DOWNLOADS</text>
