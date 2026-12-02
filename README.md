@@ -1,9 +1,9 @@
 <h1 align="center">Funky Theme 👻</h1>
 
-<p align="center">A vibrant, semantically-driven dark theme for Visual Studio Code, Cursor, and Antigravity — breaking away from the usual dull dark themes.</p>
+<p align="center">A vibrant, semantically-driven dark theme for VS Code, Cursor, and Antigravity — built for reading and reviewing code as much as writing it.</p>
 
 <p align="center">
-  <img src="public/images/funky-theme-badges.svg" alt="Funky Theme — v3.3.0, 10.2K downloads, 5 variants, MIT license" width="531">
+  <img src="public/images/funky-theme-badges.svg" alt="Funky Theme — release, downloads, variants and license">
 </p>
 
 <p align="center"><strong>📦 Get it on the <a href="https://marketplace.visualstudio.com/items?itemName=MaxGB23.funky-theme-vscode">VS Code Marketplace</a> · <a href="https://open-vsx.org/extension/MaxGB23/funky-theme-vscode">Open VSX</a> · <a href="https://zed.dev/extensions/funky-theme">Zed Extensions</a></strong></p>
@@ -41,8 +41,6 @@
 
 ---
 
-As terminal agents and AI handle more of the heavy lifting, the IDE is becoming less of a place to write everything and more of a place to review, understand, and refine. Funky Theme embraces that shift with bright, vibrant semantics — because if you're going to look at code, it shouldn't have to look dull.
-
 ## 🎨 Variants — Five ways to read the same code
 
 Different developers read code differently. Some want pure color, some want deep night, some need accessibility, some love cursive. There is a Funky variant for each of them — same palette, five experiences.
@@ -60,6 +58,8 @@ Five profiles, one palette — every variant keeps the meaning of every color wh
 ---
 
 ## 🌈 Color Philosophy
+
+As terminal agents and AI handle more of the heavy lifting, the IDE is becoming less of a place to write everything and more of a place to review, understand, and refine. Funky Theme embraces that shift with bright, vibrant semantics — because if you're going to look at code, it shouldn't have to look dull.
 
 Funky Theme is built around a **semantic, tiered color palette** defined in a single source-of-truth config file. Every color has a name and a reason to exist:
 
