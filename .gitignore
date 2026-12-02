@@ -8,3 +8,7 @@ RELEASE_NOTES.md
 
 # Seguimiento ODD: caché local de tasks (el respaldo persistente vive en Engram)
 odd/
+
+# Direcciones de diseño del skill gentle-design: artefactos de trabajo, no se versionan
+# (las aprobadas se implementan en el README/assets, no se commitean acá)
+design/
