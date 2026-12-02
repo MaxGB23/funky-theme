@@ -4,6 +4,8 @@
 
 As terminal agents and AI handle more of the heavy lifting, the IDE is becoming less of a place to write everything and more of a place to review, understand, and refine. Funky Theme embraces that shift with bright, vibrant semantics — because if you're going to look at code, it shouldn't have to look dull.
 
+<img src="public/images/funky-theme-badges.svg" alt="Funky Theme — v3.3.0, 10.2K downloads, 5 variants, MIT license" width="531">
+
 **📦 Get it on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=MaxGB23.funky-theme-vscode) · [Open VSX](https://open-vsx.org/extension/MaxGB23/funky-theme-vscode) · [Zed Extensions](https://zed.dev/extensions/funky-theme)**
 
 > 🧪 **AI Coding Agents (Beta):** [funky-theme-tui](https://github.com/MaxGB23/funky-theme-tui) · Claude Code · OpenCode · Pi
