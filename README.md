@@ -8,7 +8,7 @@
 
 <p align="center"><strong>📦 Get it on the <a href="https://marketplace.visualstudio.com/items?itemName=MaxGB23.funky-theme-vscode">VS Code Marketplace</a> · <a href="https://open-vsx.org/extension/MaxGB23/funky-theme-vscode">Open VSX</a> · <a href="https://zed.dev/extensions/funky-theme">Zed Extensions</a></strong></p>
 
-<p align="center">🧪 <strong>AI Coding Agents (Beta):</strong> <a href="https://github.com/MaxGB23/funky-theme-tui">funky-theme-tui</a> · Claude Code · OpenCode · Pi</p>
+<p align="center">🧪 <strong>Terminal &amp; AI agents (Beta):</strong> <a href="https://github.com/MaxGB23/funky-theme-tui">funky-theme-tui</a> · Claude Code · OpenCode · Pi</p>
 
 ---
 
