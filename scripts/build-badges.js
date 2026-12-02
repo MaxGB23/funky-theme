@@ -38,6 +38,11 @@ const registries = {
 // Número de variantes publicadas (una por perfil en scripts/build.js).
 const VARIANTS = 5;
 
+// Scopes de sintaxis estilizados (tokenColors de la variante Dark). No se deriva del
+// theme compilado a propósito: igual que las descargas, es un valor de entrada y
+// scripts/check-badges.js verifica que siga coincidiendo con themes/maxiano-dark.json.
+const SCOPES = 98;
+
 // Métricas de la fuente monoespaciada del SVG: el ancho de cada celda es calculable
 // sin medir texto, así el resultado es idéntico en cualquier máquina.
 const CHAR_WIDTH = 6.6;
@@ -60,6 +65,7 @@ const badges = [
   // claras quedaban una al lado de la otra y se leían como el mismo rosa.
   { label: 'DOWNLOADS', value: compact(totalDownloads), color: palette.pinkAccent },
   { label: 'VARIANTS', value: String(VARIANTS), color: palette.cyanAccent },
+  { label: 'SCOPES', value: String(SCOPES), color: palette.yellowLight },
   { label: 'LICENSE', value: 'MIT', color: palette.greenAccent }
 ];
 
@@ -88,21 +94,22 @@ badges.forEach(badge => {
 
 const totalWidth = cells.reduce((sum, cell) => sum + cell.width, 0);
 
-const aria = `Funky Theme: version ${version}, ${compact(totalDownloads)} downloads, ${VARIANTS} variants, MIT license`;
+const aria = `Funky Theme: version ${version}, ${compact(totalDownloads)} downloads, ${VARIANTS} variants, ${SCOPES} syntax scopes, MIT license`;
 
-let cursor = 0;
-const rendered = cells
-  .map(cell => {
-    const x = cursor;
-    cursor += cell.width;
-    return [
-      `<rect x="${x}" y="0" width="${cell.width}" height="${HEIGHT}" fill="${cell.background}"/>`,
-      `<text x="${x + cell.width / 2}" y="${BASELINE}" fill="${cell.color}" text-anchor="middle" letter-spacing="${cell.letterSpacing}">${cell.text}</text>`
-    ].join('\n    ');
-  })
-  .join('\n    ');
+function buildSvg() {
+  let cursor = 0;
+  const rendered = cells
+    .map(cell => {
+      const x = cursor;
+      cursor += cell.width;
+      return [
+        `<rect x="${x}" y="0" width="${cell.width}" height="${HEIGHT}" fill="${cell.background}"/>`,
+        `<text x="${x + cell.width / 2}" y="${BASELINE}" fill="${cell.color}" text-anchor="middle" letter-spacing="${cell.letterSpacing}">${cell.text}</text>`
+      ].join('\n    ');
+    })
+    .join('\n    ');
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${totalWidth}" height="${HEIGHT}" role="img" aria-label="${aria}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${totalWidth}" height="${HEIGHT}" role="img" aria-label="${aria}">
   <title>${aria}</title>
   <defs>
     <clipPath id="rounded"><rect width="${totalWidth}" height="${HEIGHT}" rx="4"/></clipPath>
@@ -112,16 +119,26 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${totalWidth}" heigh
   </g>
 </svg>
 `;
-
-const outDir = path.join(__dirname, '..', 'public', 'images');
-const outFile = path.join(outDir, 'funky-theme-badges.svg');
-
-if (!fs.existsSync(outDir)) {
-  fs.mkdirSync(outDir, { recursive: true });
 }
 
-fs.writeFileSync(outFile, svg);
+function main() {
+  const outDir = path.join(__dirname, '..', 'public', 'images');
+  const outFile = path.join(outDir, 'funky-theme-badges.svg');
 
-console.log(`badges -> public/images/funky-theme-badges.svg (${totalWidth}x${HEIGHT})`);
-console.log(`  release v${version} · downloads ${compact(totalDownloads)} (${totalDownloads}) · variants ${VARIANTS}`);
-console.log(`  installation table: VS Code ${registries.vscode} · Open VSX ${compact(registries.openvsx)} · Zed ${compact(registries.zed)}`);
+  if (!fs.existsSync(outDir)) {
+    fs.mkdirSync(outDir, { recursive: true });
+  }
+
+  fs.writeFileSync(outFile, buildSvg());
+
+  console.log(`badges -> public/images/funky-theme-badges.svg (${totalWidth}x${HEIGHT})`);
+  console.log(`  release v${version} · downloads ${compact(totalDownloads)} (${totalDownloads}) · variants ${VARIANTS} · scopes ${SCOPES}`);
+  console.log(`  installation table: VS Code ${registries.vscode} · Open VSX ${compact(registries.openvsx)} · Zed ${compact(registries.zed)}`);
+}
+
+if (require.main === module) {
+  main();
+}
+
+module.exports = { buildSvg, registries, compact, SCOPES, VARIANTS, totalWidth };
+
